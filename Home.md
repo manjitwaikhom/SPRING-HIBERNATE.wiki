@@ -306,7 +306,7 @@ Let’s first look at the spring bean configurations we need for Hibernate 3 int
 		</property>
 	</bean>
 	
-	<bean id="personDAO" class="com.journaldev.dao.PersonDAOImpl">
+	<bean id="personDAO" class="com.spring.hibernate.dao.PersonDAOImpl">
 		<property name="sessionFactory" ref="hibernate3AnnotatedSessionFactory" />
 	</bean>
 </beans>
